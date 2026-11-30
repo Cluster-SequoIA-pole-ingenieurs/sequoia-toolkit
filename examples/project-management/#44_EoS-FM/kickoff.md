@@ -11,14 +11,14 @@
 |---|---|
 | Projet / acronyme | **EoS-FM Challenge: Community-built Ensembles of Specialists for Earth Observation** |
 | Référence de la demande EasyChair | **#44** |
-| Date du kick-off | [JJ/MM/AAAA — à fixer] |
+| Date du kick-off | 07/12/2026 |
 | Porteur / référent scientifique | **Sébastien Lefèvre**, IRISA (UMR 6074), Université Bretagne Sud, Vannes — sebastien.lefevre@irisa.fr |
-| Ingénieurs SequoIA | Clément Sage (référent), Nouhaila Aitbella |
+| Ingénieurs SequoIA | Clément Sage (référent), Nouhaila Ait Bella |
 | Autres contributeurs | **Minh-Tan Pham et Pierre Adorni** (équipe scientifique IRISA/UBS) ; **ESA Φ-lab**, collaboration envisagée, apport technique non confirmé |
 | Période de soutien envisagée | Démarrage flexible, dès disponibilité des ressources ; **lancement visé dans les six mois** suivant le début du soutien `[Demande]` ; dates exactes [À décider] |
 | Liens de travail | [Dépôt du benchmark / espace documentaire / outil du porteur ou issues et tableau GitHub / GitLab à préciser] ; code scientifique : https://github.com/pierreadorni/EoS-FM ; article : https://arxiv.org/abs/2511.21523 |
 
-**Participants :** Sébastien, Nouhaila, Clément  
+**Participants :** Sébastien Lefèvre, Minh-Tan Pham, Pierre Adorni, Nouhaila Ait Bella, Clément Sage, Mathieu Person  
 **Personnes absentes à consulter :** [À renseigner ; notamment référents hébergement/SSI/ESA selon décisions]
 
 ## 1. Contexte scientifique et résultats recherchés (10 min)
@@ -255,5 +255,14 @@
 
 **Référent scientifique :** Sébastien Lefèvre — [date / confirmation]  
 **Ingénieurs SequoIA :** [Noms, date / confirmation]
+
+### Charte d'accompagnement SequoIA
+
+**Document :** [Charte d'accompagnement SequoIA pour le projet EoS-FM](https://fichiers.numerique.gouv.fr/explorer/items/files/ca3edcca-5d95-4f07-b287-0dd65137127d)
+
+**Référent scientifique signataire :** Sébastien Lefèvre
+
+- ☐ Prise de connaissance de la charte par le référent scientifique — [Date]
+- ☐ Charte signée par le référent scientifique — [Date de signature]
 
 > **Après la réunion :** finaliser **ce même document**, actualiser les statuts des informations dans les sections concernées, solliciter une confirmation écrite des responsables (§8), puis mettre en place les accès et le tableau de suivi si nécessaire, créer ou renseigner les tâches / issues correspondant aux actions du §7 dans l'outil retenu au §6 et compléter leurs liens. Les éléments non validés restent explicitement ouverts, avec responsable et échéance ; ils ne sont pas transformés en engagements implicites. Réviser la section IA si les données, les outils ou les règles changent.

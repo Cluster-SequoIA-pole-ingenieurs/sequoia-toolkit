@@ -213,4 +213,15 @@
 **Référent scientifique :** [Nom, date / confirmation]  
 **Ingénieurs SequoIA :** [Nom, date / confirmation]
 
+### Charte d'accompagnement SequoIA
+
+**Document de référence :** [Charte d'accompagnement SequoIA dans l'espace documentaire Resana du BurEx](https://resana.numerique.gouv.fr/public/perimetre/consulter/1309255?information=51833660)
+
+Consulter l'espace Resana avant la signature pour utiliser la version en vigueur de la charte.
+
+**Référent scientifique signataire :** [Nom]
+
+- ☐ Prise de connaissance de la charte par le référent scientifique — [Date]
+- ☐ Charte signée par le référent scientifique — [Date de signature]
+
 > **Après la réunion :** finaliser **ce même document**, actualiser les statuts des informations dans les sections concernées, solliciter une confirmation écrite des responsables (section 8), puis mettre en place les accès et le tableau de suivi si nécessaire, créer ou renseigner les tâches / issues correspondant aux actions de la section 7 dans l'outil retenu en section 6 et compléter leurs liens. Les éléments non validés restent explicitement ouverts, avec responsable et échéance ; ils ne sont pas transformés en engagements implicites. Réviser la section IA si les données, les outils ou les règles changent.
