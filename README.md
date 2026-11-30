@@ -120,12 +120,15 @@ template générique (`templates/project-management/`) et d'exemples préremplis
 
 | Phase | Template | Exemples | Description |
 |---|---|---|---|
+| **Sélection** | [Synthèse BurEx](templates/project-management/selection-summary.md) | *(à venir)* | Vue des demandes de la session : enjeux, impact, scores, ressources, historique des soutiens et arbitrages du BurEx |
 | **Lancement** | `templates/project-management/kickoff.md` | `#44_EoS-FM/` · `#46_WEIRDEX/` | Réunion de cadrage : identification, périmètre, livrables, prérequis, politique IA, organisation, calendrier, suivi et pérennité post-soutien |
 | **Suivi** | `templates/project-management/follow-up.md` | *(à venir)* | Points réguliers d'avancement : état des livrables, actions ouvertes, risques, ajustements de planning et de périmètre |
 | **Clôture** | `templates/project-management/closure.md` | *(à venir)* | Bilan de la tranche : livrables validés, documentation, transfert, retour d'expérience et perspectives de poursuite |
 
 ### Mode d'emploi
 
+- **Sélection** : préparer une ligne par demande à partir des évaluations du
+pôle, faire relire la synthèse, puis consigner les décisions du BurEx.
 - **Kick-off** : préremplir le template à partir de la demande EasyChair,
 modifier collectivement pendant la réunion, finaliser ensuite et valider le
 cadrage en section 8. Les actions identifiées sont reportées dans l'outil de suivi choisi.
