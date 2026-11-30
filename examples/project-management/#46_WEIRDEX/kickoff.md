@@ -1,7 +1,7 @@
 # SequoIA — Réunion de lancement d'un soutien d'ingénierie
 
 > **Document unique de cadrage, vivant** · Prérempli avant la réunion, modifié collectivement pendant le kick-off et validé ensuite.  
-> **Durée indicative :** 60–90 min · **Statut :** `Préparation` · **Dernière mise à jour :** 24/11/2026.  
+> **Durée indicative :** 90 -120 min · **Statut :** `Préparation` · **Dernière mise à jour :** 30/11/2026.  
 > **Convention :** `☐` à cocher ; compléter les champs `[entre crochets]`. **`[Demande]`** = information issue du dossier ; **`[Décision SequoIA]`** = périmètre accepté communiqué par l'équipe ; **`[Proposition]`** = hypothèse de préparation ; **`[À décider]`** = point à arbitrer ; **`[Validé – date]`** = accord explicite lors du kick-off.  
 > **Mode d’emploi :** avant la réunion, préremplir les sections 0–6 à partir de la demande EasyChair et des décisions d'acceptation. Pendant le kick-off, **modifier directement les sections concernées** pour refléter le cadrage convenu. Consigner en **section 7 les actions à réaliser**, avec leur responsable, leurs éventuels contributeurs et leur échéance, puis créer ou renseigner les tâches / issues correspondantes dans l'outil de suivi retenu en **section 6**. Après la réunion, finaliser le document et faire valider le cadrage en **section 8**.  
 > **Périmètre retenu pour ce premier soutien : 6 mois, centré sur T1, T2 et T4.** Les autres volets du projet scientifique pourront faire l'objet d'une **nouvelle demande de soutien** ; ils ne constituent pas un engagement de cette première intervention.
@@ -12,14 +12,14 @@
 |---|---|
 | Projet / acronyme | **WEIRDEX** — *Global weirding and extremes of extremes: Refining hybrid model–observation analysis of intense storms* |
 | Référence de la demande EasyChair | **#46** |
-| Date du kick-off | [JJ/MM/AAAA] |
-| Porteur / référent scientifique | **Bertrand Chapron**, Ifremer, équipe **ODYSSEY** (LOPS / Lab-STICC / IRMAR) · Bertrand.Chapron@ifremer.fr |
-| Ingénieurs SequoIA | **Clément**, **Kamel** — [référent opérationnel à préciser] |
-| Autres contributeurs | **Quentin Febvre**, **Alexis Mouche** (Ifremer–LOPS : télédétection et interactions air–mer) ; **Ronan Fablet** (assimilation de données et IA générative) |
-| Période de soutien envisagée | **6 mois** — **[Décision SequoIA]** ; date de début et répartition de charge à fixer. La demande initiale évoquait Q1 2027 et ±3 mois de flexibilité pour un programme de 12 mois : calendrier à **revalider pour la tranche de six mois**. |
+| Date du kick-off | XX/01/2027 (à déterminer) |
+| Porteur / référent scientifique | **Bertrand Chapron**, Ifremer, équipe **ODYSSEY** (LOPS / Lab-STICC / IRMAR) · bertrand.chapron@ifremer.fr |
+| Ingénieurs SequoIA | **Kamel Ait-Mohand** (référent opérationnel, Lab-STICC, Brest), **Clément Sage** (IRISA, Vannes)
+| Autres contributeurs | **Quentin Febvre**, **Alexis Mouche** (Ifremer–LOPS : télédétection et interactions air–mer) ; **Ronan Fablet** (Lab-STICC: assimilation de données et IA générative) |
+| Période de soutien envisagée | **6 mois** — **A partir de janvier 2027** |
 | Liens de travail | [Dépôt(s) à retenir] · [Espace documentaire] · [Outil de suivi retenu en section 6] |
 
-**Participants :** Bertrand, Kamel, Clément [À confirmer]  
+**Participants :** Bertrand Chapron, Quentin Febvre, Alexis Mouche, Ronan Fablet, Kamel Ait-Mohand, Clément Sage et Mathieu Person [À confirmer]  
 **Personnes absentes à consulter :** [À compléter]
 
 ## 1. Contexte scientifique et résultats recherchés (10 min)
@@ -65,7 +65,7 @@ Démontrer une chaîne **de bout en bout sur un petit sous-ensemble d'événemen
 - Généralisation à **tous** les événements depuis 2014, à **tous** les modèles ou toutes les métriques sans arbitrage sur la charge.
 
 **Hypothèses structurantes — [À décider] :**  
-Le soutien retenu est de **6 personnes-mois maximum à confirmer dans le cadrage opérationnel**, mobilisés par deux ingénieurs selon une répartition à déterminer. **Les estimations initiales T1 (4 PM) + T2 (3 PM) + T4 (1,5 PM) totalisent 8,5 PM** : une **réduction de périmètre d'environ 2,5 PM d'effort estimé** est donc indispensable si cette estimation reste pertinente. Identifier les sources, événements, modèles et métriques prioritaires avant tout engagement sur une couverture exhaustive. Dépendance aux accès SAR, au stockage, aux GPU, aux licences et aux référents scientifiques.
+Le soutien retenu est de **6 personnes-mois maximum**, mobilisés par deux ingénieurs, consacrant chacun 50% de leur temps  de travail à ce projet. **Les estimations initiales T1 (4 PM) + T2 (3 PM) + T4 (1,5 PM) totalisent 8,5 PM** : une **réduction de périmètre d'environ 2,5 PM d'effort estimé** est donc indispensable si cette estimation reste pertinente. Identifier les sources, événements, modèles et métriques prioritaires avant tout engagement sur une couverture exhaustive. Dépendance aux accès SAR, au stockage, aux GPU, aux licences et aux référents scientifiques.
 
 ## 3. État de l'existant et prérequis (10 min)
 
@@ -146,15 +146,15 @@ Le soutien retenu est de **6 personnes-mois maximum à confirmer dans le cadrage
 | Sujet / chantier | Responsable | Contribution attendue |
 |---|---|---|
 | Arbitrages scientifiques, sélection des événements et validation des livrables | Bertrand Chapron (référent) ; [référents thématiques à nommer] | Définir cas prioritaires, métriques et conditions de réussite |
-| **T1 — Cubes et pipeline données** | [Clément ou Kamel — à décider] | Mise à disposition des données et expertise SAR / océanographie |
-| **T2 — Hindcasts neuronaux / HPC** | [Clément ou Kamel — à décider] | Choix des modèles, accès aux ressources, validation des configurations |
-| **T4 — Métriques et benchmark SAR** | [Clément ou Kamel — à décider] | Spécifications scientifiques des métriques et validation des résultats |
+| **T1 — Cubes et pipeline données** | Kamel [Proposition]  | Mise à disposition des données et expertise SAR / océanographie |
+| **T2 — Hindcasts neuronaux / HPC** | Clément [Proposition] | Choix des modèles, accès aux ressources, validation des configurations |
+| **T4 — Métriques et benchmark SAR** | Clément [Proposition] | Spécifications scientifiques des métriques et validation des résultats |
 | Fourniture du code et des produits SAR | [Référent(s) Ifremer/équipe à nommer] | Comptes, documentation, exemples, droits d'usage |
 | Infrastructure / support technique | [Contact Datarmor à identifier] | Ressources GPU/stockage, quotas, conteneurs, transferts |
 
 **Charge d'ingénierie envisagée :** **6 personnes-mois pour cette tranche** — **[Décision SequoIA]**. Répartition entre **Clément et Kamel**, quotités, disponibilité et périmètre priorisé à préciser. **[À décider]**  
 **Point d'arbitrage essentiel :** les estimations du dossier pour **T1 + T2 + T4 = 8,5 personnes-mois** (4 + 3 + 1,5). Le contenu retenu devra être redimensionné pour tenir dans six personnes-mois, sans présumer que toutes les sorties initiales seront réalisables.  
-**Période et contraintes de calendrier :** [Date de début – date de fin ; période de six mois]. La préférence Q1 2027 figurant dans la demande initiale **reste à confirmer** pour cette première tranche. Toute poursuite après six mois dépend d'une **nouvelle soumission / acceptation**, sans continuité automatique.
+**Période et contraintes de calendrier :** Janvier à Juin 2027. Toute poursuite après six mois dépend d'une **nouvelle soumission / acceptation**, sans continuité automatique.
 
 | Jalons | Échéance cible — **[Proposition]** | Résultat observable |
 |---|---|---|
@@ -183,7 +183,7 @@ Le soutien retenu est de **6 personnes-mois maximum à confirmer dans le cadrage
 **Outil de suivi et tableau du projet :** [Nom / URL de l'outil existant ou liens vers les issues et le tableau]  
 **Responsable de la mise en place et des accès :** [Clément ou Kamel — à désigner ; accès à prévoir pour Bertrand et les contributeurs impliqués]  
 **Organisation du suivi des tâches :** [Responsables, statuts, priorités, échéances et signalement des blocages ; ex. À faire / En cours / Terminé]  
-**Journal de suivi :** [Lien vers le document cumulatif du soutien] — modèle : [journal de suivi](../../../templates/project-management/follow-up.md).
+**Journal de suivi :** [Note Mardown](https://codimd.math.cnrs.fr/E5CKyJTGT3KJ7yFj7gK00g)
 
 > **Éviter la double saisie :** ce document de kick-off reste la référence pour le cadrage ; l'outil retenu porte le suivi détaillé des tâches, responsables, statuts et échéances ; le journal de suivi consigne les avancées significatives, blocages, décisions et prochaines priorités, avec des liens vers les tâches concernées.
 
@@ -235,5 +235,14 @@ Le soutien retenu est de **6 personnes-mois maximum à confirmer dans le cadrage
 
 **Référent scientifique :** Bertrand Chapron — [Date / confirmation]  
 **Ingénieurs SequoIA :** Clément, Kamel — [Date / confirmation]
+
+### Charte d'accompagnement SequoIA
+
+**Document :** [Charte d'accompagnement SequoIA pour le projet WEIRDEX](https://fichiers.numerique.gouv.fr/explorer/items/files/599fa07c-89ae-4f6d-b8d7-9e9f7cbf7c9d)
+
+**Référent scientifique signataire :** Bertrand Chapron
+
+- ☐ Prise de connaissance de la charte par le référent scientifique — [Date]
+- ☐ Charte signée par le référent scientifique — [Date de signature]
 
 > **Après la réunion :** finaliser **ce même document**, actualiser les statuts des informations dans les sections concernées, solliciter une confirmation écrite (section 8), puis mettre en place les accès et le tableau de suivi si nécessaire, créer ou renseigner les tâches / issues correspondant aux actions de la section 7 dans l'outil retenu en section 6 et compléter leurs liens. Les éléments non validés restent explicitement ouverts, avec responsable et échéance ; ils ne sont pas transformés en engagements implicites. Réviser la section IA si les données, les outils ou les règles changent. **La poursuite éventuelle des travaux T3/T5 ou l'extension de T1/T2/T4 relève d'une nouvelle demande de soutien**, sans engagement automatique dans la présente tranche.
