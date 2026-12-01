@@ -1,7 +1,7 @@
 # SequoIA — Réunion de lancement d'un soutien d'ingénierie — EoS-FM Challenge
 
 > **Document unique de cadrage, vivant** · Prérempli avant la réunion, modifié collectivement pendant le kick-off et validé ensuite.  
-> **Durée indicative :** 60–90 min · **Statut :** `Préparation` · **Dernière mise à jour :** 23/11/2026.  
+> **Durée indicative :** 90–120 min · **Statut :** `Préparation` · **Dernière mise à jour :** 01/12/2026.  
 > **Convention :** `☐` à cocher ; compléter les champs `[entre crochets]`. **`[Demande]`** = information présente dans la proposition EasyChair #44 ; **`[Proposition]`** = hypothèse de cadrage non validée ; **`[À décider]`** = question ouverte ; **`[Validé – date]`** = accord explicite.  
 > **Mode d’emploi :** avant la réunion, préremplir les sections 0–6 à partir de la demande EasyChair #44, en distinguant informations établies, propositions et points à décider. Pendant le kick-off, **modifier directement les sections concernées** pour refléter le cadrage convenu. Consigner en **section 7 les actions à réaliser**, avec leur responsable, leurs éventuels contributeurs et leur échéance, puis créer ou renseigner les tâches / issues correspondantes dans l'outil de suivi retenu en **section 6**. Après la réunion, finaliser le document et faire valider le cadrage en **section 8**.
 
@@ -15,7 +15,7 @@
 | Porteur / référent scientifique | **Sébastien Lefèvre**, IRISA (UMR 6074), Université Bretagne Sud, Vannes — sebastien.lefevre@irisa.fr |
 | Ingénieurs SequoIA | Clément Sage (référent), Nouhaila Ait Bella |
 | Autres contributeurs | **Minh-Tan Pham et Pierre Adorni** (équipe scientifique IRISA/UBS) ; **ESA Φ-lab**, collaboration envisagée, apport technique non confirmé |
-| Période de soutien envisagée | Démarrage flexible, dès disponibilité des ressources ; **lancement visé dans les six mois** suivant le début du soutien `[Demande]` ; dates exactes [À décider] |
+| Période de soutien  | Décembre 2026 – Juin 2027  |
 | Liens de travail | [Dépôt du benchmark / espace documentaire / outil du porteur ou issues et tableau GitHub / GitLab à préciser] ; code scientifique : https://github.com/pierreadorni/EoS-FM ; article : https://arxiv.org/abs/2511.21523 |
 
 **Participants :** Sébastien Lefèvre, Minh-Tan Pham, Pierre Adorni, Nouhaila Ait Bella, Clément Sage, Mathieu Person  
@@ -40,7 +40,7 @@
 
 | ID | Livrable concret | Critère d'acceptation vérifiable | Validation par |
 |---|---|---|---|
-| L1 | **Benchmark Codabench déployable et versionné** : soumissions de collections, suivi des évaluations et leaderboard | Une soumission de référence suit le parcours dépôt → validation → évaluation → publication sur l'instance cible ; une phase continue sans date de fin est configurée ; permissions vérifiées avec des comptes organisateur et participant | [Porteur + responsable plateforme à confirmer] |
+| L1 | **Benchmark [Codabench](https://www.codabench.org/competitions/18633/) déployable et versionné** : soumissions de collections, suivi des évaluations et leaderboard | Une soumission de référence suit le parcours dépôt → validation → évaluation → publication sur l'instance cible ; une phase continue sans date de fin est configurée ; permissions vérifiées avec des comptes organisateur et participant | [Porteur + responsable plateforme à confirmer] |
 | L2 | **Pipeline scientifique EoS-FM intégré et reproductible**, sur un ensemble initial de tâches réelles | Une référence scientifique convenue est reproduite avec une tolérance et des seeds explicites ; adaptation des bandes, assemblage, régimes de données et budget d'entraînement aval, métriques et conditions de mesure des coûts documentés ; chaque résultat est relié aux versions du modèle, du protocole, des données et de l'environnement | [Équipe scientifique, référent à désigner] |
 | L3 | **Contrat de soumission et environnement d'exécution maîtrisés** | Une collection conforme est acceptée ; formats invalides et dépassements de ressources sont traités ; le code participant ne peut accéder aux labels privés de test ni modifier le protocole d'entraînement aval ; accès réseau, fichiers, journaux et sorties vérifiés sur l'environnement cible | [Responsable technique + hébergeur/SSI à désigner] |
 | L4 | **Politique de protection du test et de comparabilité à long terme**, accompagnée de son mécanisme d'application initial | Budget d'évaluations et retour participant définis ; quotas et exceptions vérifiés ; aucun détail interdit du test n'est accessible via interface, API, logs ou fichiers ; une procédure de changement de version préserve les résultats antérieurs sans mélanger les scores | [Équipe scientifique + futur exploitant à désigner] |
@@ -57,7 +57,7 @@
 
 **Hors périmètre initial (évolutions possibles) :**
 - `[Proposition]` Accepter sans restriction du code, des conteneurs, frameworks ou installations de dépendances fournis par les participants.
-- `[Proposition]` Refaire un portail de soumission ou un ordonnanceur déjà assuré par Codabench ; couvrir immédiatement toutes les tâches PANGAEA et tous les capteurs.
+- `[Proposition]` Refaire un portail de soumission ou un ordonnanceur déjà assuré par Codabench ; couvrir immédiatement toutes les tâches PANGAEA / Φ-lab et tous les capteurs.
 - `[Proposition]` Fusionner automatiquement les contributions de plusieurs équipes en un modèle communautaire ; cette exploitation scientifique et ses droits de réutilisation sont distincts de l'évaluation individuelle des collections.
 - `[Proposition]` Garantir l'absence de surapprentissage sur un test consulté indéfiniment.
 
@@ -69,8 +69,8 @@
 | Contenu d'une soumission | Collection d'encodeurs gelés, poids, métadonnées et prétraitements d'entrée nécessaires ; architectures/formats contrôlés, code personnalisé seulement si isolé du pipeline de confiance | `[À décider]` Architectures, dépendances, taille/nombre de spécialistes, contrat des représentations ; éléments fournis par le participant et éléments contrôlés par l'organisateur |
 | Normalisation, fusion et décodeur | Normalisation des représentations, sélection, fusion et entraînement aval contrôlés par les organisateurs ; architecture du décodeur commune pour une tâche donnée, poids réentraînés pour chaque collection | `[À décider]` Règles d'assemblage et de projection, dimension/capacité à l'entrée du décodeur, composants entraînables, initialisation et budget commun|
 | Adaptation des bandes et modalités | Le participant déclare bandes, modalités et prétraitements attendus ; les organisateurs définissent les adaptations autorisées selon les tâches | `[À décider]` Compatibilité avec les données Φ-lab (spectral, spatial, temporel), adaptations physiquement justifiées ou heuristiques, règles en cas de modalité absente ; une entrée compatible en dimensions ne garantit pas un transfert pertinent entre SAR et optique, ni l'utilisation de tous les encodeurs sur toute tâche |
-| Nombre et sélection des encodeurs | Distinguer **N soumis**, **encodeurs réellement exécutés** et **k retenus pour la fusion** ; politique commune de sélection par tâche, apprise sur entraînement/validation uniquement | `[À décider]` Tous les encodeurs ou top-k ; k fixe ou soumis à un budget ; sélection par tâche ou routage par image ; limites de calcul/mémoire et coût de sélection |
-| Volume de supervision et entraînement aval | Examiner les régimes **10 % et 100 %** comme deux conditions distinctes ; si un seul régime est retenu au MVP, privilégier le faible volume sous réserve de pertinence scientifique et de coût | `[À décider]` Régime(s) retenu(s), unité d'échantillonnage (scènes, parcelles, dates, annotations), sous-ensembles communs et séparation spatiale/temporelle, seeds/répétitions, nombre d'époques ou de mises à jour ; validation commune pour le choix des checkpoints et hyperparamètres |
+| Nombre et sélection des encodeurs | Distinguer **N soumis**, **encodeurs réellement exécutés** et **k retenus pour la fusion** ; politique commune de sélection par tâche, apprise sur entraînement/validation uniquement | `[À décider]` Tous les encodeurs ou top-k ; k fixe ou soumis à un budget ; sélection par tâche (top-k appris); limites de calcul/mémoire et coût de sélection |
+| Volume de supervision et entraînement aval | Examiner les régimes **10 % et 100 %** comme deux conditions distinctes  | `[À décider]` Régime(s) retenu(s), unité d'échantillonnage (scènes, parcelles, dates, annotations), sous-ensembles communs et séparation spatiale/temporelle, seeds/répétitions, nombre d'époques ou de mises à jour ; validation commune pour le choix des checkpoints et hyperparamètres |
 | Provenance et contamination | Provenance d'entraînement par encodeur et modèles parents ; distinguer transfert depuis une tâche similaire et exposition préalable aux données d'évaluation | `[À décider]` Usage autorisé du train aval, exposition aux images de validation/test avec ou sans labels, doublons et recouvrements géographiques/temporels ; contrôles possibles et traitement d'une provenance inconnue ou d'un recouvrement identifié |
 | Score scientifique et retour participant | Agrégat à précision limitée ; diagnostics détaillés réservés aux organisateurs ; pas de prédictions ou de logs privés publiés | `[À décider]` Pertinence de l'Avg DTB (Distance To Best) ou d'un autre agrégat ; métriques par tâche, sens, échelles/normalisation et pondérations ; meilleur résultat de référence fixe ou évolutif, traitement d'un dépassement de référence, tâches manquantes et ex æquo ; stabilité des scores historiques dans une version |
 | Efficacité computationnelle | Mesurer séparément la qualité scientifique et le coût avant d'envisager un score composite ; mesures de la chaîne complète sur matériel/entrées communs | `[À décider]` FLOPs et convention de comptage, latence, débit (FPS à taille fixée ou pixels/tuiles par seconde), pic mémoire GPU et coût d'adaptation aval ; inclure passages multiples d'adaptation, sélection, encodeurs exécutés, fusion et décodeur ; contraintes d'admission, indicateurs ou classement distinct |
@@ -138,7 +138,6 @@
 
 **Origine des restrictions :** `[À décider]` Conditions Φ-lab/ESA, droits sur les jeux, licences, conditions du challenge, règles de l'établissement et accords de partenariat à vérifier.  
 **Informations qui ne doivent pas être soumises à un outil d'IA externe :** `[À décider]` Par précaution, ne transmettre **aucun jeu privé, soumission non autorisée, secret ou configuration sensible** tant que les règles ne sont pas formalisées.  
-**Interlocuteur pour validation SSI / DPO / juridique / valorisation si nécessaire :** [Service / personne à identifier]
 
 ### 4.3 Environnement autorisé — décision opérationnelle
 
@@ -170,7 +169,7 @@
 | Contrat de soumission et intégration scientifique | [Ingénieur SequoIA responsable à nommer] | Interface des spécialistes, adaptation EoS-FM, reproductibilité et tests scientifiques |
 | Déploiement, protection du test et transfert | [Ingénieur SequoIA responsable à nommer] | Configuration, quotas, contrôles de publication, validation technique et procédures d'exploitation |
 
-**Charge d'ingénierie envisagée :** **6 personnes-mois** `[Demande]`, formulés comme un ingénieur à temps plein pendant six mois. `[À décider]` Répartition effective entre deux ingénieurs SequoIA ; hypothèse de 50 % chacun pendant six mois à confirmer.
+**Charge d'ingénierie envisagée :** **6 personnes-mois** `[Demande]`, formulés comme un ingénieur à temps plein pendant six mois. `[Décision SequoIA]` Répartition effective entre deux ingénieurs SequoIA ; à 50 % chacun pendant six mois.
 
 **Période et contraintes de calendrier :** `[Demande]` Lancement visé dans les six mois suivant le début du soutien, sous réserve des ressources, données et validations. `[Proposition]` Distinguer la livraison initiale du benchmark et son fonctionnement récurrent sur les mois/années suivants ; dates absolues et niveau d'ouverture à confirmer.
 
@@ -203,7 +202,7 @@
 **Outil de suivi et tableau du projet :** [Nom / URL de l'outil du porteur ou liens vers les issues et le tableau].  
 **Responsable de la mise en place et des accès :** [À désigner ; accès au porteur et aux deux ingénieurs].  
 **Organisation du suivi des tâches :** `[Proposition]` Responsable, priorité, échéance et éventuel blocage par tâche ; statuts À faire / En cours / À valider / Terminé ; jalons reliés aux livrables L1–L5.  
-**Journal de suivi :** [Lien vers le journal cumulatif du soutien] — modèle : [journal de suivi](../../../templates/project-management/follow-up.md).  
+**Journal de suivi :** [Note Markdown](https://codimd.math.cnrs.fr/zx46AyZkSYiWVHsB6QMgJw).
 
 > **Éviter la double saisie :** ce kick-off reste la référence du cadrage ; l'outil retenu porte le détail des tâches, responsables, statuts et échéances ; le journal rassemble avancées significatives, blocages, décisions et priorités, avec liens vers les tâches.
 
