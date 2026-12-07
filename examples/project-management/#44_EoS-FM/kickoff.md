@@ -246,7 +246,7 @@
 | Clarifier la politique d'utilisation des assistants IA de développement | [Porteur + autorité compétente] | [Ingénieurs] | [À fixer] | [À créer] |
 | Confirmer le niveau d'ouverture à M6 et les responsables/moyens de fonctionnement après soutien | [Porteur + hébergeur] | [Référent scientifique, futur exploitant] | [À fixer] | [À créer] |
 
-**Questions ouvertes nécessitant une action :** reporter dans le tableau les points restants des §2.2, §3.1 et §6.1, avec décideur, échéance et impact sur le démarrage, le pilote ou l'ouverture ; confirmer également la répartition des six personnes-mois entre les deux ingénieurs.  
+**Questions ouvertes nécessitant une action :** reporter dans le tableau les points restants des §2.2, §3.1 et §6.1, avec décideur, échéance et impact sur le démarrage, le pilote ou l'ouverture .  
 **Prochaine réunion :** [Date / modalité].
 
 ## 8. Validation du cadrage
